@@ -4,15 +4,15 @@
 [![Scikit-learn](https://img.shields.io/badge/Scikit--learn-1.2-orange.svg)](https://scikit-learn.org/)
 [![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
-## 📌 Overview
+##  Overview
 
 A machine learning system for predicting heart disease using **Support Vector Machine (SVM)** with multiple kernels, hyperparameter tuning, and comprehensive evaluation. Achieves **92% accuracy** in detecting heart disease from clinical data.
 
-> 🎯 Built with Python, Scikit-learn, and visualized with Matplotlib/Seaborn
+> Built with Python, Scikit-learn, and visualized with Matplotlib/Seaborn
 
 ---
 
-## ✨ Key Features
+##  Key Features
 
 - ✅ **Data Processing** - Handles missing values & categorical variables
 - 🔍 **Multiple Kernels** - Linear, RBF, Polynomial, Sigmoid
@@ -31,7 +31,7 @@ A machine learning system for predicting heart disease using **Support Vector Ma
 | Feature | Description | Type |
 |---------|-------------|------|
 | Age | Patient age | Numeric |
-| Sex | 0=Female, 1=Male | Binary |
+| Gender| 0=Female, 1=Male | Binary |
 | ChestPainType | Type of chest pain | Categorical |
 | RestingBP | Resting blood pressure | Numeric |
 | Cholesterol | Serum cholesterol | Numeric |
